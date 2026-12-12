@@ -1,0 +1,14 @@
+outcome,base,party_Republican,party_Democrat,party_Independent,party_Other,educ,age,female,nonwhite,income,resid_sd,trait,source
+trust_multidimensional,68.18608665032106,-3.3102499214319048,13.49282416573186,0,3.178593651387788,4.711374587827341,-1.7350922925872823,-5.983481800479244,-6.683019099903439,1.398645759962614,30.07756831537629,sci_trust,"fitted: gssr::gss_all [consci] - GSS confidence in the scientific community; 1=a great deal .. 3=hardly any, so reversed. Closest public analogue to the primary outcome, but it is about 'the scientific community' rather than climate scientists specifically, and it is 3 categories rather than a 0-100 slider."
+trust_post,68.18608665032106,-3.3102499214319048,13.49282416573186,0,3.178593651387788,4.711374587827341,-1.7350922925872823,-5.983481800479244,-6.683019099903439,1.398645759962614,30.07756831537629,sci_trust,fitted: gssr::gss_all [consci] - same item as above; fitted separately so the single-item outcome can carry a wider residual sd
+distrust_post,33,14,-12,0,4,-2.5,0.5,-1,0,0,21,sci_trust,mirror of trust_post; ambivalence means it is not 100 - trust
+inst_trust_mean,55,-9,9,0,-4,2.5,0,0,0,0,18,sci_trust,Pew institutional confidence; averaged over 5 heterogeneous targets
+funding_perceptions,80.82109383539925,-19.177745121191553,8.953493006573497,0,-7.259339506018877,1.2518811018024145,-5.280638392517925,4.134076652144465,-1.3091693648279117,-1.5238354339648175,29.185366781095674,sci_trust,"fitted: gssr::gss_all [natenvir] - GSS: are we spending too much / about right / too little on improving and protecting the environment. 1=too little .. 3=too much, so reversed to run in the submission's direction (higher = wants more spending). Environment, not climate research specifically."
+belief_post,68,-20,16,0,-6,3,-2,2,1,0,24,clim_concern,Yale CCC / Pew belief items; Hornsey 2016 for predictor ordering
+concern_mean,56,-21,18,0,-6,2,-2.5,3,3,0,23,clim_concern,Yale CCC worry / seriousness / priority items
+policy_general,60,-21,17,0,-6,2.5,-2,2.5,2.5,-1,24,clim_concern,Yale CCC 'government should do more'
+policy_specific_mean,60,-17,14,0,-5,2,-1.5,3,2.5,-1,20,clim_concern,averaged over 7 policies of very different popularity
+policy_role_mean,65,-11,10,0,-4,3,0,1.5,1,0,19,clim_concern,Pew items on scientists' role in policy debates
+behavior_mean,45,-12,10,0,-4,1,-3,3,2,1,21,action,Hornsey 2016: belief-behaviour link is weak
+donation_ams,2.6,-0.9,0.8,0,-0.3,0.1,-0.1,0.2,0.1,0.1,2.6,action,"dictator-game norms; bimodal, low mean"
+newsletter_signup,12,-6,6,0,-2,1,-1,1,0.5,0,10,action,in-survey opt-in rates are typically well under 20%

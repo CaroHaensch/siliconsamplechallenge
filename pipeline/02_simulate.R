@@ -96,7 +96,7 @@ suppressPackageStartupMessages({
 ## ---------------------------------------------------------------------------
 
 RUN <- list(
-  dry_run = FALSE,
+  dry_run = TRUE,
   stage   = "survey",
   limit   = NA_integer_,
   resume  = FALSE,

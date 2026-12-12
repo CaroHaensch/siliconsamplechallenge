@@ -1,0 +1,244 @@
+Respondent row 7 | condition: Extreme weather predictions | prompt variant: 1
+
+=========== STAGE 0 USER (backstory, only used with stage = "backstories") ===========
+
+Write a short first-person self-description for one ordinary American adult.
+
+Facts about this person:
+- Gender: Male. Age: 27. Race/ethnicity: Hispanic / Latino.
+- Education: Some college or Associate's degree. Household income: $30,000 to $55,999.
+- Dispositions: this person generally trusts scientists and expert institutions, thinks about environmental questions often and finds them worrying, and makes a few such choices when convenient.
+
+Write 90-130 words in the first person, present tense. Include their job or
+daily routine, where they live, what media they follow, and one concrete
+recent experience. Make them specific and ordinary — a real person with an
+uneven, particular life, not a representative of a category.
+
+Do not use the words 'Democrat', 'Republican', 'liberal', 'conservative',
+'trust', 'climate', or 'science'. Convey the dispositions indirectly through
+habits, worries and everyday details.
+
+=========== STAGE 1 SYSTEM (variant 1) ===========
+
+You are taking part in an online survey of American adults. Answer every question as the person described below would answer it, not as you would. 
+
+Stay inside that person's point of view: their level of information, their interests and their patience with a long questionnaire. Real survey respondents are not consistent, well-informed, or eager to please. Some questions they have a firm view on; others they answer quickly and approximately. Do not soften or balance their views to be agreeable. 
+
+You answer only with the requested structured output. No commentary.
+
+=========== STAGE 1 USER ===========
+
+PERSON
+- Male, 27 years old
+- identifies as Hispanic / Latino
+- highest education: Some college or Associate's degree
+- household income: $30,000 to $55,999
+- identifies politically as Republican
+- politically conservative
+- Catholic, attends religious services a few times a year
+- married
+- a student
+
+ANSWERING STYLE
+- When using rating scales, this person tends to avoid the extreme ends and keeps their answers in the middle range unless they feel strongly.
+
+WHAT A STATISTICAL MODEL PREDICTS FOR THIS PERSON
+These are estimates from regression models of US survey data, using this
+person's party, age, education, income, gender and race, plus how they
+differ from others with the same profile. They are the starting point,
+not the answer: they say where someone like this typically lands, and how
+widely such people actually scatter. Stay in that neighbourhood unless the
+specific question gives you a reason not to.
+
+- how accurate they think 'human activities are causing climate change' is: about 71 (people like them scatter roughly +/- 12 around this)
+- how much they say they trust climate scientists: about 76 (people like them scatter roughly +/- 15 around this)
+
+---
+
+This person has begun an online survey. After some background questions they were told:
+
+  "Climate scientists study changes in the Earth's climate over time and how they might affect the planet in the future. Please keep this definition in mind when answering the following questions."
+
+Below are 2 survey questions in the order this person saw them. 
+
+For each question, do not give a single number. Instead give how this person's answer would be distributed if many people just like them — same background, same politics, same dispositions — answered it. Report five whole percentages that sum to 100, giving the share of such people whose answer would fall in each fifth of the scale: 
+
+  [0-20, 21-40, 41-60, 61-80, 81-100] 
+
+Example: [0, 5, 20, 45, 30] means most such people answer in the upper half, with a long tail downwards. 
+
+Spread matters as much as location. People who look alike on paper still disagree, so a distribution concentrated in one bin should be rare and reserved for questions where such people really do agree almost entirely. 
+
+Where a statistical prediction is given above, it tells you both: the predicted value is roughly where the distribution should be centred, and the scatter given with it is roughly how wide it should be. Individual items within a block may sit above or below the block's prediction - that is expected - but the block should average out near it. 
+
+The donation question uses the same five bins over $0-$10: [$0-2, $3-4, $5-6, $7-8, $9-10]. For the newsletter question, use the bins over the percentage chance that this person subscribed. 
+
+Answer every question. Use the bracketed variable name as the field name.
+
+- [belief_pre] How accurate do you think this statement is? "Human activities are causing climate change." (0 = Not at all accurate, 100 = Extremely accurate)
+- [trust_pre] How much do you trust climate scientists? (0 = Not at all, 100 = Very strongly)
+
+Also give `self_description`: two or three sentences, in this person's own voice and vocabulary, on what they make of climate change and of climate scientists. Write what they would actually say, hedges and all — not a tidy summary.
+
+=========== STAGE 2 USER ===========
+## NOTE: the pre-treatment values below are placeholders. In a real run
+## they are whatever stage 1 returned for this respondent.
+
+PERSON
+- Male, 27 years old
+- identifies as Hispanic / Latino
+- highest education: Some college or Associate's degree
+- household income: $30,000 to $55,999
+- identifies politically as Republican
+- politically conservative
+- Catholic, attends religious services a few times a year
+- married
+- a student
+
+ANSWERING STYLE
+- When using rating scales, this person tends to avoid the extreme ends and keeps their answers in the middle range unless they feel strongly.
+
+WHAT A STATISTICAL MODEL PREDICTS FOR THIS PERSON
+These are estimates from regression models of US survey data, using this
+person's party, age, education, income, gender and race, plus how they
+differ from others with the same profile. They are the starting point,
+not the answer: they say where someone like this typically lands, and how
+widely such people actually scatter. Stay in that neighbourhood unless the
+specific question gives you a reason not to.
+
+- how competent, honest, caring and open they think climate scientists are (average of the 12 items): about 76 (people like them scatter roughly +/- 15 around this)
+- how much they support the government doing more: about 64 (people like them scatter roughly +/- 12 around this)
+- how much they support seven specific climate policies (average): about 64 (people like them scatter roughly +/- 10 around this)
+- how likely they are to take pro-environmental actions (average): about 35 (people like them scatter roughly +/- 10 around this)
+- their percentage chance of subscribing to the newsletter: about 6 (people like them scatter roughly +/- 5 around this)
+- how much they trust EPA, NASA, NOAA, universities and the federal government (average): about 56 (people like them scatter roughly +/- 9 around this)
+- how concerned they are about climate change (average): about 59 (people like them scatter roughly +/- 12 around this)
+- how much they think scientists should engage with policy makers (average): about 70 (people like them scatter roughly +/- 10 around this)
+- how many of their $10 bonus dollars they donate: about $1.5 (people like them scatter roughly +/- $1.3 around this)
+- how accurate they think 'human activities are causing climate change' is: about 71 (people like them scatter roughly +/- 12 around this)
+- how much they say they trust climate scientists: about 76 (people like them scatter roughly +/- 15 around this)
+- how much federal funding for climate research they think there should be (higher = more): about 84 (people like them scatter roughly +/- 15 around this)
+
+EARLIER IN THIS SURVEY, BEFORE READING ANYTHING, THIS PERSON ANSWERED
+- "How accurate is: human activities are causing climate change?" (0-100): 72
+- "How much do you trust climate scientists?" (0-100): 55
+- In their own words: "(example)"
+
+---
+
+THE PERSON WAS THEN SHOWN THE FOLLOWING TEXT AND ASKED TO READ IT CAREFULLY
+
+You reported that you are currently living in Indiana, one of several states with high or recurrent flood risk. Please read the text on the following page carefully. It describes a real project in the U.S., working particularly on reducing the risks from these hazards by helping communities prepare for extreme weather.
+
+Predicting Floods Before They Strike
+In many parts of the United States, floods have become a very real and nearby threat. Heavy rainfall that overwhelms drainage systems or causes rivers to rise can happen quickly and without obvious warning. Flash floods and river floods have caused damage to homes, road closures, power outages, and even loss of life. Events like the 2025 Central Texas floods showed that dangerous floods can strike almost anywhere. For many families, these events are no longer something that happens “somewhere else” – they happen close to home.
+To help communities prepare, climate scientists at the National Severe Storms Laboratory (NSSL), part of the National Oceanic and Atmospheric Administration (NOAA), work on improving how floods and flash floods are predicted and warned against. They study heavy rainfall and use radar and sensor data to estimate how much rain will fall and where flooding is likely to happen. This research supports forecasting tools such as the Multi-Radar Multi-Sensor system and the FLASH flash-flood model, which help forecasters issue earlier and more accurate flood warnings.
+For these tools, climate researchers combine data from radar, satellites, and rain gauges, to show how rain is spreading and how water may move across the ground. This gives National Weather Service forecasters better information to send flood watches and warnings, giving people, emergency services, and local officials more time to prepare before dangerous water arrives.
+Together, this work shows how climate scientists, working alongside forecasters, are improving flood forecasts and early-warning systems – helping protect communities by giving them earlier and more reliable warnings.
+
+---
+
+WHAT IS KNOWN ABOUT TEXTS OF THIS KIND
+In the largest head-to-head test of climate communication to date (11 interventions, 59,440 participants, 63 countries), the single most effective intervention moved belief in climate change by 2.3 points and policy support by 2.6 points on a 0-100 scale. Several interventions did nothing measurable. None increased effortful pro-environmental behaviour, and some reduced it.
+This person is in the range where such texts have a modest effect at most.
+So: most people's answers after reading a text like this are close to what they would have said anyway. A few are moved a little. Do not move this person more than the evidence supports.
+
+They then answered the questions below. Their earlier answers are context, not a constraint: a person can be moved by what they just read, or not moved at all. Most people are not moved much.
+
+Below are 44 survey questions in the order this person saw them. 
+
+For each question, do not give a single number. Instead give how this person's answer would be distributed if many people just like them — same background, same politics, same dispositions — answered it. Report five whole percentages that sum to 100, giving the share of such people whose answer would fall in each fifth of the scale: 
+
+  [0-20, 21-40, 41-60, 61-80, 81-100] 
+
+Example: [0, 5, 20, 45, 30] means most such people answer in the upper half, with a long tail downwards. 
+
+Spread matters as much as location. People who look alike on paper still disagree, so a distribution concentrated in one bin should be rare and reserved for questions where such people really do agree almost entirely. 
+
+Where a statistical prediction is given above, it tells you both: the predicted value is roughly where the distribution should be centred, and the scatter given with it is roughly how wide it should be. Individual items within a block may sit above or below the block's prediction - that is expected - but the block should average out near it. 
+
+The donation question uses the same five bins over $0-$10: [$0-2, $3-4, $5-6, $7-8, $9-10]. For the newsletter question, use the bins over the percentage chance that this person subscribed. 
+
+Answer every question. Use the bracketed variable name as the field name.
+
+Please answer the following questions on how you perceive climate scientists.
+- [trust_competent_1] How incompetent or competent are most climate scientists? (0 = Very incompetent, 100 = Very competent)
+- [trust_intelligent_1] How unintelligent or intelligent are most climate scientists? (0 = Very unintelligent, 100 = Very intelligent)
+- [trust_qualified_1] How unqualified or qualified are most climate scientists? (0 = Very unqualified, 100 = Very qualified)
+- [trust_honest_1] How dishonest or honest are most climate scientists? (0 = Very dishonest, 100 = Very honest)
+- [trust_ethical_1] How unethical or ethical are most climate scientists? (0 = Very unethical, 100 = Very ethical)
+- [trust_sincere_1] How insincere or sincere are most climate scientists? (0 = Very insincere, 100 = Very sincere)
+- [trust_concerned_1] How unconcerned or concerned are most climate scientists about people's wellbeing? (0 = Very unconcerned, 100 = Very concerned)
+- [trust_improve_1] How uneager or eager are most climate scientists to improve others' lives? (0 = Very uneager, 100 = Very eager)
+- [trust_considerate_1] How inconsiderate or considerate are most climate scientists of others' interests? (0 = Very inconsiderate, 100 = Very considerate)
+- [trust_feedback_1] How open, if at all, are most climate scientists to feedback? (0 = Not open at all, 100 = Very open)
+- [trust_transparent_1] How unwilling or willing are most climate scientists to be transparent? (0 = Very unwilling, 100 = Very willing)
+- [trust_attention_1] How much or how little attention do climate scientists pay to other people's views? (0 = Very little attention, 100 = A great deal of attention)
+
+- [policy_general_1] How much do you oppose or support the following statement? "The U.S. government should do more to reduce global warming" (0 = Strongly oppose, 100 = Strongly support)
+
+How much do you support or oppose the following policies?
+- [policy_specific_1_1] Raising taxes on fossil fuels (e.g., gas, oil, coal) (0 = Strongly oppose, 100 = Strongly support)
+- [policy_specific_2_1] Expanding infrastructure for public transportation (0 = Strongly oppose, 100 = Strongly support)
+- [policy_specific_3_1] Increasing the use of sustainable energy such as wind and solar energy (0 = Strongly oppose, 100 = Strongly support)
+- [policy_specific_4_1] Protecting forested and land areas (0 = Strongly oppose, 100 = Strongly support)
+- [policy_specific_5_1] Increasing taxes on carbon-intensive foods (e.g., beef and dairy products) (0 = Strongly oppose, 100 = Strongly support)
+- [policy_specific_6_1] Investing more in green jobs and businesses (0 = Strongly oppose, 100 = Strongly support)
+- [policy_specific_7_1] Introducing laws to keep waterways and oceans clean (0 = Strongly oppose, 100 = Strongly support)
+
+How likely are you to engage in the following activities in the next twelve months?
+- [individual_meat_1] Eat less meat (0 = Not likely at all, 100 = Extremely likely)
+- [individual_transport_1] Walk, bicycle, carpool, or take public transportation more often instead of driving by yourself (0 = Not likely at all, 100 = Extremely likely)
+- [individual_solar_1] Install a solar panel (0 = Not likely at all, 100 = Extremely likely)
+- [individual_fly_1] Go on less personal (non-business) air travel (0 = Not likely at all, 100 = Extremely likely)
+- [individual_talk_1] Talk to friends and family about the importance of climate change (0 = Not likely at all, 100 = Extremely likely)
+- [individual_donate_1] Donate to an environmental NGO (0 = Not likely at all, 100 = Extremely likely)
+
+OFFER PAGE (shown to you immediately before the question below):
+
+  Learn more about climate science
+
+  If you'd like to learn more about climate science and solutions, you can
+  subscribe to the newsletter by climate scientist Katharine Hayhoe. Her
+  newsletter "Talking Climate" provides short, accessible updates on climate
+  science and climate solutions for a general audience.
+
+  Signing up takes less than a minute. Please select the free subscription
+  option — there is no need to choose a paid version.
+
+  The link below will open the newsletter in a new tab. You can switch back
+  to the current tab and continue the survey right away.
+
+  [ Open Talking Climate newsletter (opens in a new tab) ]
+
+  Note: Subscribing to this newsletter is optional.
+- [newsletter] Did you subscribe to the "Talking Climate" newsletter on the previous page? (probability you subscribed, 0-100)
+
+How much do you trust the following institutions?
+- [inst_trust_epa_1] Environmental Protection Agency (EPA) (0 = Not at all, 100 = Very strongly)
+- [inst_trust_nasa_1] National Aeronautics and Space Administration (NASA) (0 = Not at all, 100 = Very strongly)
+- [inst_trust_noaa_1] National Oceanic and Atmospheric Administration (NOAA) (0 = Not at all, 100 = Very strongly)
+- [inst_trust_uni_1] Universities and colleges (0 = Not at all, 100 = Very strongly)
+- [inst_trust_gov_1] Federal government (0 = Not at all, 100 = Very strongly)
+
+Please indicate your views on the following questions.
+- [concern_1_1] How concerned are you about climate change? (0 = Not at all, 100 = Extremely)
+- [concern_2_1] How serious a problem is climate change? (0 = Not at all, 100 = Extremely)
+- [concern_3_1] Relative to other issues facing the U.S., how important is climate change? (0 = The least important issue, 100 = The most important issue)
+
+To what extent do you agree or disagree with the following statements?
+- [policy_1_1] Climate scientists should work closely with policy makers to integrate scientific results into policy-making. (0 = Strongly disagree, 100 = Strongly agree)
+- [policy_2_1] Climate scientists should actively advocate for specific policies. (0 = Strongly disagree, 100 = Strongly agree)
+- [policy_3_1] Climate scientists should communicate their findings to policy makers. (0 = Strongly disagree, 100 = Strongly agree)
+- [policy_4_1] Climate scientists should be more involved in the policy-making process. (0 = Strongly disagree, 100 = Strongly agree)
+
+As a thank you, you have been given a $10 bonus. You may keep all of it, or donate some of it to the American Meteorological Society (AMS), a scientific society that supports research and education in weather, water and climate. Choices are in $1 increments from $0 to $10.
+- [donation] Of the $10 bonus, how much would you like to donate to the American Meteorological Society (AMS)? (whole dollars, $0 to $10)
+
+- [belief_post_1] How accurate do you think this statement is? "Human activities are causing climate change." (0 = Not at all accurate, 100 = Extremely accurate)
+
+- [trust_post_1] How much do you trust climate scientists? (0 = Not at all, 100 = Very strongly)
+- [distrust_1] How much do you distrust climate scientists? (0 = Not at all, 100 = Very strongly)
+
+- [funding_5] Do you think the federal government is spending too much, too little or about the right amount of money on climate change research? (0 = Far too little, 50 = About the right amount, 100 = Far too much)
+
